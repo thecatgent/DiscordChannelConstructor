@@ -1,0 +1,86 @@
+{
+  "id": "streamer",
+  "name": "📺 Streamer",
+  "description": "Шаблон для стримеров: donate-каналы, анонсы, чат подписчиков.",
+  "version": "1.0.0",
+  "colorPalette": {
+    "primary": "#9146FF",
+    "secondary": "#FF0000",
+    "danger": "#ED4245",
+    "success": "#57F287"
+  },
+  "roles": [
+    { "name": "👑 Streamer", "color": "#9146FF", "permissions": ["Administrator"], "hoist": true },
+    {
+      "name": "🛡️ Mod",
+      "color": "#5865F2",
+      "permissions": ["ManageMessages", "ModerateMembers"],
+      "hoist": true
+    },
+    { "name": "💎 VIP", "color": "#FFD700", "hoist": true },
+    { "name": "🟣 Subscriber", "color": "#9146FF", "hoist": true },
+    { "name": "💜 Donator", "color": "#E91E63" },
+    { "name": "🎮 Viewer", "color": "#99AAB5" }
+  ],
+  "categories": [
+    {
+      "name": "📋 ИНФОРМАЦИЯ",
+      "channels": [
+        { "name": "📜-правила", "type": "text" },
+        { "name": "📢-анонсы", "type": "announcement" },
+        { "name": "📅-расписание-стримов", "type": "text" },
+        { "name": "🔗-ссылки", "type": "text" }
+      ]
+    },
+    {
+      "name": "💬 ОБЩЕНИЕ",
+      "channels": [
+        { "name": "💬-общий-чат", "type": "text", "slowmode": 3 },
+        { "name": "🎮-игры-стрима", "type": "text" },
+        { "name": "🎬-клипы", "type": "text" }
+      ]
+    },
+    {
+      "name": "💎 SUB-ZONE",
+      "channels": [
+        { "name": "💎-sub-only", "type": "text", "topic": "Только для подписчиков" },
+        { "name": "💜-донатеры", "type": "text" }
+      ]
+    },
+    {
+      "name": "💰 DONATE",
+      "channels": [
+        { "name": "💰-как-задонатить", "type": "text" },
+        { "name": "🎁-розыгрыши", "type": "text" }
+      ]
+    },
+    {
+      "name": "🔊 ГОЛОСОВЫЕ",
+      "channels": [
+        { "name": "🎙️ Streaming", "type": "voice", "bitrate": 128000 },
+        { "name": "🎤 Общий", "type": "voice" },
+        { "name": "➕ Создать комнату", "type": "voice", "tempVoice": true }
+      ]
+    }
+  ],
+  "automod": {
+    "antiInvite": true,
+    "antiSpam": { "enabled": true, "messageLimit": 5, "interval": 5 },
+    "antiCaps": { "enabled": true, "threshold": 70 }
+  },
+  "welcomeMessage": {
+    "channel": "💬-общий-чат",
+    "embed": {
+      "title": "📺 Добро пожаловать на канал!",
+      "description": "Привет, {user}! Не забудь подписаться и включить уведомления о стримах.",
+      "color": "#9146FF"
+    },
+    "autoRole": "🎮 Viewer"
+  },
+  "rules": [
+    "Уважайте стримера и подписчиков",
+    "Никаких спойлеров и токсичности",
+    "Реклама других каналов запрещена",
+    "Соблюдайте Twitch-правила вне стрима тоже"
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "id": "gaming",
+  "name": "🎮 Gaming Community",
+  "description": "Геймерское сообщество с лобби, игровыми категориями и LFG.",
+  "version": "1.0.0",
+  "colorPalette": {
+    "primary": "#5865F2",
+    "secondary": "#FF73FA",
+    "danger": "#ED4245",
+    "success": "#57F287"
+  },
+  "roles": [
+    { "name": "👑 Owner", "color": "#FFD700", "permissions": ["Administrator"], "hoist": true },
+    {
+      "name": "🛡️ Moderator",
+      "color": "#5865F2",
+      "permissions": ["ManageMessages", "KickMembers", "ModerateMembers"],
+      "hoist": true
+    },
+    { "name": "🎮 Gamer", "color": "#57F287", "hoist": true },
+    { "name": "🎨 Artist", "color": "#FF73FA" },
+    { "name": "🎬 Streamer", "color": "#9146FF" }
+  ],
+  "categories": [
+    {
+      "name": "📋 ИНФОРМАЦИЯ",
+      "channels": [
+        { "name": "📜-правила", "type": "text", "topic": "Правила сервера" },
+        { "name": "📢-анонсы", "type": "announcement" },
+        { "name": "🎉-добро-пожаловать", "type": "text" }
+      ]
+    },
+    {
+      "name": "💬 ОБЩЕНИЕ",
+      "channels": [
+        { "name": "💬-общий-чат", "type": "text", "slowmode": 3 },
+        { "name": "🎮-обсуждение-игр", "type": "text" },
+        { "name": "🎨-арты", "type": "text" },
+        { "name": "🤖-команды-бота", "type": "text" }
+      ]
+    },
+    {
+      "name": "🔊 ГОЛОСОВЫЕ",
+      "channels": [
+        { "name": "🎤 Общий", "type": "voice", "userLimit": 10 },
+        { "name": "➕ Создать комнату", "type": "voice", "tempVoice": true },
+        { "name": "🎮 Gaming #1", "type": "voice" },
+        { "name": "🎬 Streaming", "type": "voice", "bitrate": 128000 }
+      ]
+    },
+    {
+      "name": "🏆 СОРЕВНОВАНИЯ",
+      "channels": [
+        { "name": "🏆-турниры", "type": "forum" },
+        { "name": "📊-рейтинг", "type": "text" }
+      ]
+    }
+  ],
+  "reactionRoles": [
+    {
+      "channel": "🎮-обсуждение-игр",
+      "title": "Выбери свои любимые игры",
+      "options": [
+        { "emoji": "⚔️", "role": "Dota 2 Player", "description": "Игроки в Dota 2" },
+        { "emoji": "🔫", "role": "CS Player", "description": "Counter-Strike" },
+        { "emoji": "🏗️", "role": "Minecraft Player", "description": "Майнкрафт" }
+      ]
+    }
+  ],
+  "automod": {
+    "antiInvite": true,
+    "antiSpam": { "enabled": true, "messageLimit": 5, "interval": 5 },
+    "antiCaps": { "enabled": true, "threshold": 70 }
+  },
+  "welcomeMessage": {
+    "channel": "🎉-добро-пожаловать",
+    "embed": {
+      "title": "Добро пожаловать, {user}!",
+      "description": "Ты {memberCount}-й участник 🎮 Поздоровайся в общем чате!",
+      "color": "#5865F2"
+    },
+    "autoRole": "🎮 Gamer"
+  },
+  "rules": [
+    "Уважайте друг друга",
+    "Не спамьте и не флудите",
+    "Запрещены оскорбления и токсичность",
+    "Реклама — только в #🎬-streaming",
+    "Слушайте модераторов"
+  ]
+}

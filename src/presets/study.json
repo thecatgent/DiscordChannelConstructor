@@ -1,0 +1,83 @@
+{
+  "id": "study",
+  "name": "📚 Study Group",
+  "description": "Учебный сервер: предметы, домашка, экзамены.",
+  "version": "1.0.0",
+  "colorPalette": {
+    "primary": "#3498DB",
+    "secondary": "#9B59B6",
+    "danger": "#E74C3C",
+    "success": "#2ECC71"
+  },
+  "roles": [
+    {
+      "name": "👨‍🏫 Преподаватель",
+      "color": "#F1C40F",
+      "permissions": ["ManageMessages"],
+      "hoist": true
+    },
+    { "name": "📚 Староста", "color": "#3498DB", "permissions": ["ManageMessages"], "hoist": true },
+    { "name": "✏️ Студент", "color": "#2ECC71", "hoist": true },
+    { "name": "🎓 Выпускник", "color": "#9B59B6" }
+  ],
+  "categories": [
+    {
+      "name": "📋 ИНФОРМАЦИЯ",
+      "channels": [
+        { "name": "📜-правила", "type": "text" },
+        { "name": "📅-расписание", "type": "text" },
+        { "name": "📢-анонсы", "type": "announcement" }
+      ]
+    },
+    {
+      "name": "📖 ПРЕДМЕТЫ",
+      "channels": [
+        { "name": "🧮-математика", "type": "text" },
+        { "name": "🧪-физика", "type": "text" },
+        { "name": "💻-информатика", "type": "text" },
+        { "name": "🇬🇧-английский", "type": "text" },
+        { "name": "📚-литература", "type": "text" }
+      ]
+    },
+    {
+      "name": "📝 ДОМАШКА",
+      "channels": [
+        { "name": "📝-домашние-задания", "type": "forum" },
+        { "name": "🤔-помощь", "type": "text" }
+      ]
+    },
+    {
+      "name": "🔊 ГОЛОСОВЫЕ",
+      "channels": [
+        { "name": "📚 Учебная #1", "type": "voice" },
+        { "name": "👥 Группа", "type": "voice" },
+        { "name": "➕ Создать комнату", "type": "voice", "tempVoice": true }
+      ]
+    },
+    {
+      "name": "🎯 ЭКЗАМЕНЫ",
+      "channels": [
+        { "name": "🎯-подготовка", "type": "text" },
+        { "name": "📊-результаты", "type": "text" }
+      ]
+    }
+  ],
+  "automod": {
+    "antiSpam": { "enabled": true, "messageLimit": 5, "interval": 5 }
+  },
+  "welcomeMessage": {
+    "channel": "📜-правила",
+    "embed": {
+      "title": "Добро пожаловать в учебный кружок!",
+      "description": "Привет, {user}! Загляни в #📅-расписание и закрепляй роль предмета.",
+      "color": "#3498DB"
+    },
+    "autoRole": "✏️ Студент"
+  },
+  "rules": [
+    "Никакой токсичности — учимся вместе",
+    "Используйте профильные каналы для вопросов",
+    "Не списывайте — помогайте другим разобраться",
+    "Уважайте время преподавателей"
+  ]
+}

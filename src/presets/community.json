@@ -1,0 +1,70 @@
+{
+  "id": "community",
+  "name": "🎉 Community Server",
+  "description": "Универсальный шаблон для сообщества по интересам.",
+  "version": "1.0.0",
+  "colorPalette": {
+    "primary": "#5865F2",
+    "secondary": "#FEE75C",
+    "danger": "#ED4245",
+    "success": "#57F287"
+  },
+  "roles": [
+    { "name": "👑 Owner", "color": "#FFD700", "permissions": ["Administrator"], "hoist": true },
+    {
+      "name": "🛡️ Modteam",
+      "color": "#5865F2",
+      "permissions": ["ManageMessages", "ModerateMembers"],
+      "hoist": true
+    },
+    { "name": "🌟 Активный", "color": "#FEE75C", "hoist": true },
+    { "name": "💎 Booster", "color": "#FF73FA" },
+    { "name": "👋 Участник", "color": "#99AAB5" }
+  ],
+  "categories": [
+    {
+      "name": "📋 ИНФОРМАЦИЯ",
+      "channels": [
+        { "name": "📜-правила", "type": "text" },
+        { "name": "📢-анонсы", "type": "announcement" },
+        { "name": "🎉-приветствия", "type": "text" }
+      ]
+    },
+    {
+      "name": "💬 ОБЩЕНИЕ",
+      "channels": [
+        { "name": "💬-общий-чат", "type": "text", "slowmode": 3 },
+        { "name": "📷-фото", "type": "text" },
+        { "name": "🎵-музыка", "type": "text" },
+        { "name": "🤖-команды-бота", "type": "text" }
+      ]
+    },
+    {
+      "name": "🔊 ГОЛОСОВЫЕ",
+      "channels": [
+        { "name": "🎤 Общий", "type": "voice" },
+        { "name": "🎵 Music", "type": "voice" },
+        { "name": "➕ Создать комнату", "type": "voice", "tempVoice": true }
+      ]
+    }
+  ],
+  "automod": {
+    "antiInvite": true,
+    "antiSpam": { "enabled": true, "messageLimit": 5, "interval": 5 }
+  },
+  "welcomeMessage": {
+    "channel": "🎉-приветствия",
+    "embed": {
+      "title": "🎉 Добро пожаловать!",
+      "description": "Привет, {user}! Расскажи о себе в #💬-общий-чат.",
+      "color": "#5865F2"
+    },
+    "autoRole": "👋 Участник"
+  },
+  "rules": [
+    "Будьте вежливы",
+    "Не флудите и не спамьте",
+    "Запрещена реклама и приглашения",
+    "Соблюдайте правила Discord"
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "id": "crypto",
+  "name": "₿ Crypto / Trading",
+  "description": "Сервер для трейдеров: сигналы, аналитика, портфели.",
+  "version": "1.0.0",
+  "colorPalette": {
+    "primary": "#F7931A",
+    "secondary": "#26A17B",
+    "danger": "#E74C3C",
+    "success": "#27AE60"
+  },
+  "roles": [
+    { "name": "🐳 Whale", "color": "#F7931A", "permissions": ["Administrator"], "hoist": true },
+    { "name": "📊 Analyst", "color": "#3498DB", "permissions": ["ManageMessages"], "hoist": true },
+    { "name": "💼 Trader", "color": "#27AE60", "hoist": true },
+    { "name": "🦐 Shrimp", "color": "#FF73FA" },
+    { "name": "🐂 Bull", "color": "#27AE60" },
+    { "name": "🐻 Bear", "color": "#C0392B" }
+  ],
+  "categories": [
+    {
+      "name": "📋 ИНФОРМАЦИЯ",
+      "channels": [
+        { "name": "📜-правила", "type": "text" },
+        { "name": "📢-анонсы", "type": "announcement" },
+        { "name": "⚠️-disclaimer", "type": "text" }
+      ]
+    },
+    {
+      "name": "📊 АНАЛИТИКА",
+      "channels": [
+        { "name": "📊-ta", "type": "text" },
+        { "name": "📰-новости", "type": "text" },
+        { "name": "📈-сигналы", "type": "text" },
+        { "name": "🔮-прогнозы", "type": "forum" }
+      ]
+    },
+    {
+      "name": "💬 ОБЩЕНИЕ",
+      "channels": [
+        { "name": "💬-общий-чат", "type": "text", "slowmode": 5 },
+        { "name": "💼-портфели", "type": "text" },
+        { "name": "💎-альткоины", "type": "text" },
+        { "name": "🟠-bitcoin", "type": "text" },
+        { "name": "💎-defi", "type": "text" }
+      ]
+    },
+    {
+      "name": "🔊 ГОЛОСОВЫЕ",
+      "channels": [
+        { "name": "📊 Trading floor", "type": "voice" },
+        { "name": "🎤 Общий", "type": "voice" },
+        { "name": "➕ Создать комнату", "type": "voice", "tempVoice": true }
+      ]
+    }
+  ],
+  "automod": {
+    "antiInvite": true,
+    "antiSpam": { "enabled": true, "messageLimit": 5, "interval": 5 },
+    "blockedWords": ["pump", "moon mission", "rugpull"]
+  },
+  "welcomeMessage": {
+    "channel": "⚠️-disclaimer",
+    "embed": {
+      "title": "₿ Welcome, trader",
+      "description": "Привет, {user}. Помни: NFA — Not Financial Advice. Всё, что ты тут видишь — личное мнение.",
+      "color": "#F7931A"
+    },
+    "autoRole": "🦐 Shrimp"
+  },
+  "rules": [
+    "Никаких реферальных ссылок",
+    "Запрещён спам токенами и схемами",
+    "Не давайте финансовых советов — делитесь мнением",
+    "Будьте корректны в дискуссиях"
+  ]
+}

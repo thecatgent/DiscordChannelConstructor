@@ -1,0 +1,78 @@
+{
+  "id": "anime",
+  "name": "🌸 Anime Club",
+  "description": "Аниме-сообщество: тайтлы, обсуждения, рекомендации.",
+  "version": "1.0.0",
+  "colorPalette": {
+    "primary": "#FF73FA",
+    "secondary": "#FFB6C1",
+    "danger": "#ED4245",
+    "success": "#FFC0CB"
+  },
+  "roles": [
+    { "name": "🌸 Сэнсэй", "color": "#FF73FA", "permissions": ["Administrator"], "hoist": true },
+    {
+      "name": "🗡️ Самурай-модератор",
+      "color": "#9B59B6",
+      "permissions": ["ManageMessages"],
+      "hoist": true
+    },
+    { "name": "🎌 Отаку", "color": "#FFB6C1", "hoist": true },
+    { "name": "📺 Watcher", "color": "#FFC0CB" },
+    { "name": "📖 Mangaka", "color": "#E91E63" }
+  ],
+  "categories": [
+    {
+      "name": "📋 ИНФОРМАЦИЯ",
+      "channels": [
+        { "name": "📜-правила", "type": "text" },
+        { "name": "📢-анонсы", "type": "announcement" },
+        { "name": "🌸-добро-пожаловать", "type": "text" }
+      ]
+    },
+    {
+      "name": "🎬 АНИМЕ",
+      "channels": [
+        { "name": "🎬-обсуждение-аниме", "type": "text", "slowmode": 3 },
+        { "name": "📅-сезоны", "type": "text" },
+        { "name": "💡-рекомендации", "type": "text" },
+        { "name": "📖-манга", "type": "text" }
+      ]
+    },
+    {
+      "name": "🎨 ТВОРЧЕСТВО",
+      "channels": [
+        { "name": "🎨-фан-арт", "type": "text" },
+        { "name": "✍️-фанфики", "type": "forum" },
+        { "name": "🎵-AMV", "type": "text" }
+      ]
+    },
+    {
+      "name": "🔊 ГОЛОСОВЫЕ",
+      "channels": [
+        { "name": "🌸 Watch Party", "type": "voice", "userLimit": 15 },
+        { "name": "🎤 Общий", "type": "voice" },
+        { "name": "➕ Создать комнату", "type": "voice", "tempVoice": true }
+      ]
+    }
+  ],
+  "automod": {
+    "antiSpam": { "enabled": true, "messageLimit": 5, "interval": 5 },
+    "antiCaps": { "enabled": true, "threshold": 70 }
+  },
+  "welcomeMessage": {
+    "channel": "🌸-добро-пожаловать",
+    "embed": {
+      "title": "🌸 Добро пожаловать в клуб!",
+      "description": "Konnichiwa, {user}! Расскажи о своём любимом тайтле в #🎬-обсуждение-аниме.",
+      "color": "#FF73FA"
+    },
+    "autoRole": "🎌 Отаку"
+  },
+  "rules": [
+    "Спойлеры — только под тегом ||...||",
+    "Уважайте чужие вкусы",
+    "Запрещён хентай и NSFW",
+    "Никакого пиратства / ссылок на скачивание"
+  ]
+}

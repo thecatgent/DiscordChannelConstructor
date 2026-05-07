@@ -1,0 +1,100 @@
+{
+  "id": "developer",
+  "name": "💻 Developer Hub",
+  "description": "Хаб для разработчиков: языки программирования, code review, проекты.",
+  "version": "1.0.0",
+  "colorPalette": {
+    "primary": "#2C3E50",
+    "secondary": "#16A085",
+    "danger": "#C0392B",
+    "success": "#27AE60"
+  },
+  "roles": [
+    { "name": "🧙 Architect", "color": "#9B59B6", "permissions": ["Administrator"], "hoist": true },
+    { "name": "👨‍💻 Senior", "color": "#F1C40F", "permissions": ["ManageMessages"], "hoist": true },
+    { "name": "💻 Developer", "color": "#27AE60", "hoist": true },
+    { "name": "🎓 Junior", "color": "#3498DB" },
+    { "name": "🐍 Pythonista", "color": "#3776AB" },
+    { "name": "🦀 Rustacean", "color": "#CE412B" },
+    { "name": "🟦 TypeScript", "color": "#3178C6" },
+    { "name": "☕ Java", "color": "#ED8B00" },
+    { "name": "🐹 Gopher", "color": "#00ADD8" }
+  ],
+  "categories": [
+    {
+      "name": "📋 ИНФОРМАЦИЯ",
+      "channels": [
+        { "name": "📜-правила", "type": "text" },
+        { "name": "📢-анонсы", "type": "announcement" },
+        { "name": "💼-вакансии", "type": "text" }
+      ]
+    },
+    {
+      "name": "💻 ОБСУЖДЕНИЯ",
+      "channels": [
+        { "name": "💬-общий-чат", "type": "text", "slowmode": 3 },
+        { "name": "❓-вопросы", "type": "text" },
+        { "name": "👀-code-review", "type": "forum" },
+        { "name": "📚-обучение", "type": "text" }
+      ]
+    },
+    {
+      "name": "🛠️ ПРОЕКТЫ",
+      "channels": [
+        { "name": "🛠️-pet-проекты", "type": "forum" },
+        { "name": "🤝-coop", "type": "text" },
+        { "name": "🚀-deploy-help", "type": "text" }
+      ]
+    },
+    {
+      "name": "🧑‍💻 ЯЗЫКИ",
+      "channels": [
+        { "name": "🐍-python", "type": "text" },
+        { "name": "🦀-rust", "type": "text" },
+        { "name": "🟦-typescript", "type": "text" },
+        { "name": "🐹-go", "type": "text" },
+        { "name": "☕-java", "type": "text" }
+      ]
+    },
+    {
+      "name": "🔊 ГОЛОСОВЫЕ",
+      "channels": [
+        { "name": "🤝 Pair programming", "type": "voice", "userLimit": 5 },
+        { "name": "🎙️ Общий", "type": "voice" },
+        { "name": "➕ Создать комнату", "type": "voice", "tempVoice": true }
+      ]
+    }
+  ],
+  "reactionRoles": [
+    {
+      "channel": "🧑‍💻-роли-языков",
+      "title": "Выбери свой стек",
+      "options": [
+        { "emoji": "🐍", "role": "🐍 Pythonista", "description": "Python" },
+        { "emoji": "🦀", "role": "🦀 Rustacean", "description": "Rust" },
+        { "emoji": "🟦", "role": "🟦 TypeScript", "description": "TypeScript" },
+        { "emoji": "☕", "role": "☕ Java", "description": "Java" },
+        { "emoji": "🐹", "role": "🐹 Gopher", "description": "Go" }
+      ]
+    }
+  ],
+  "automod": {
+    "antiInvite": true,
+    "antiSpam": { "enabled": true, "messageLimit": 5, "interval": 5 }
+  },
+  "welcomeMessage": {
+    "channel": "📜-правила",
+    "embed": {
+      "title": "💻 Welcome, hacker!",
+      "description": "Hi, {user}! Pick your stack and ship something today.",
+      "color": "#27AE60"
+    },
+    "autoRole": "💻 Developer"
+  },
+  "rules": [
+    "Используйте триплет бэктиков для кода",
+    "Минимальный воспроизводимый пример — обязательно",
+    "Никаких NSFW и оффтопа",
+    "Помогайте джунам — мы все когда-то начинали"
+  ]
+}

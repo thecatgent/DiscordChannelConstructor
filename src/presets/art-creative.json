@@ -1,0 +1,73 @@
+{
+  "id": "art-creative",
+  "name": "🎨 Art & Creative",
+  "description": "Художники, музыканты, креаторы: галереи, фидбек, заказы.",
+  "version": "1.0.0",
+  "colorPalette": {
+    "primary": "#E91E63",
+    "secondary": "#F1C40F",
+    "danger": "#C0392B",
+    "success": "#27AE60"
+  },
+  "roles": [
+    { "name": "🎨 Curator", "color": "#E91E63", "permissions": ["ManageMessages"], "hoist": true },
+    { "name": "🖌️ Художник", "color": "#9B59B6", "hoist": true },
+    { "name": "🎵 Музыкант", "color": "#3498DB", "hoist": true },
+    { "name": "📷 Фотограф", "color": "#27AE60" },
+    { "name": "✍️ Писатель", "color": "#F1C40F" },
+    { "name": "🎬 Видеомейкер", "color": "#FF5722" }
+  ],
+  "categories": [
+    {
+      "name": "📋 ИНФОРМАЦИЯ",
+      "channels": [
+        { "name": "📜-правила", "type": "text" },
+        { "name": "📢-анонсы", "type": "announcement" }
+      ]
+    },
+    {
+      "name": "🎨 ГАЛЕРЕИ",
+      "channels": [
+        { "name": "🎨-арт", "type": "text" },
+        { "name": "📷-фото", "type": "text" },
+        { "name": "🎵-музыка", "type": "text" },
+        { "name": "🎬-видео", "type": "text" },
+        { "name": "✍️-тексты", "type": "forum" }
+      ]
+    },
+    {
+      "name": "💡 ФИДБЕК",
+      "channels": [
+        { "name": "💡-критика", "type": "text" },
+        { "name": "🤝-коллабы", "type": "text" },
+        { "name": "💼-заказы", "type": "text" }
+      ]
+    },
+    {
+      "name": "🔊 ГОЛОСОВЫЕ",
+      "channels": [
+        { "name": "🎨 Drawing together", "type": "voice" },
+        { "name": "🎤 Общий", "type": "voice" },
+        { "name": "➕ Создать комнату", "type": "voice", "tempVoice": true }
+      ]
+    }
+  ],
+  "automod": {
+    "antiSpam": { "enabled": true, "messageLimit": 5, "interval": 5 }
+  },
+  "welcomeMessage": {
+    "channel": "🎨-арт",
+    "embed": {
+      "title": "🎨 Welcome, creator!",
+      "description": "Привет, {user}! Поделись своей последней работой и получи фидбек.",
+      "color": "#E91E63"
+    },
+    "autoRole": "🖌️ Художник"
+  },
+  "rules": [
+    "Уважайте чужой труд",
+    "Не воруйте арты",
+    "Конструктивная критика — только по запросу",
+    "AI-арт помечайте тегом #AI"
+  ]
+}

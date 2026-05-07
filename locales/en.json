@@ -1,0 +1,80 @@
+{
+  "common": {
+    "yes": "Yes",
+    "no": "No",
+    "cancel": "Cancel",
+    "confirm": "Confirm",
+    "next": "Next",
+    "previous": "Previous",
+    "close": "Close",
+    "loading": "Loading…",
+    "success": "Success",
+    "error": "Error",
+    "unknown_error": "An unexpected error occurred."
+  },
+  "errors": {
+    "no_permission": "You don't have permission to use this command.",
+    "bot_no_permission": "The bot lacks permissions for this action. Check role hierarchy.",
+    "guild_only": "This command can only be used in a server.",
+    "not_found": "Not found.",
+    "cooldown": "On cooldown. Try again in {seconds}s."
+  },
+  "setup": {
+    "wizard_title": "🛠️ Server Setup Wizard",
+    "wizard_pick_preset": "Pick a preset to apply to this server.",
+    "wizard_confirm": "Apply preset **{name}**? This will create roles and channels.",
+    "wizard_wipe": "Wipe existing roles and channels first?",
+    "applied": "Preset **{name}** applied. Created: {roles} roles, {channels} channels.",
+    "applying": "Applying preset **{name}**…",
+    "preview_title": "🔍 Preset Preview",
+    "no_preset_applied": "No preset has been applied to this server yet.",
+    "current_status": "Active preset: **{name}** (applied <t:{ts}:R> by <@{user}>)"
+  },
+  "preset": {
+    "list_title": "📦 Available Presets",
+    "saved": "Preset **{name}** saved.",
+    "deleted": "Preset **{name}** deleted.",
+    "exported": "Preset **{name}** exported.",
+    "imported": "Preset **{name}** imported.",
+    "invalid_json": "Invalid JSON or preset schema.",
+    "not_found": "Preset not found."
+  },
+  "guild": {
+    "created": "🛡️ Guild **{name}** created!",
+    "exists": "A guild with this name already exists.",
+    "not_found": "Guild not found.",
+    "joined": "You joined guild **{name}**.",
+    "left": "You left guild **{name}**.",
+    "kicked": "User was kicked from the guild.",
+    "invited": "User was invited to the guild.",
+    "not_member": "You aren't in any guild.",
+    "not_leader": "Only the guild leader can do this.",
+    "treasury_deposited": "Deposited **{amount}** to guild treasury. Total: **{total}**.",
+    "disbanded": "Guild **{name}** has been disbanded.",
+    "leveled_up": "Guild **{name}** reached level **{level}**!"
+  },
+  "economy": {
+    "balance": "<@{user}>'s balance: **{amount}** 💰",
+    "daily_claimed": "Daily reward: **{amount}** 💰",
+    "daily_wait": "Next reward <t:{ts}:R>.",
+    "weekly_claimed": "Weekly reward: **{amount}** 💰",
+    "work_result": "You worked and earned **{amount}** 💰",
+    "transferred": "Transferred **{amount}** 💰 to <@{user}>.",
+    "insufficient": "Insufficient funds."
+  },
+  "level": {
+    "rank": "<@{user}> — level **{level}** ({xp}/{next} XP)",
+    "leveled_up": "🎉 <@{user}> reached level **{level}**!"
+  },
+  "moderation": {
+    "banned": "🔨 <@{user}> banned. Reason: {reason}",
+    "kicked": "👢 <@{user}> kicked. Reason: {reason}",
+    "timed_out": "⏱️ <@{user}> timed out for {duration}. Reason: {reason}",
+    "warned": "⚠️ <@{user}> warned ({count}/3). Reason: {reason}",
+    "purged": "🧹 Deleted {count} messages."
+  },
+  "help": {
+    "title": "📖 Command Help",
+    "select_category": "Select a category"
+  }
+}

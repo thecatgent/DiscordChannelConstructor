@@ -1,0 +1,36 @@
+{
+  "id": "minimal",
+  "name": "⚪ Minimal",
+  "description": "Минималистичный пресет без излишеств.",
+  "version": "1.0.0",
+  "colorPalette": {
+    "primary": "#2B2D31",
+    "secondary": "#99AAB5",
+    "danger": "#ED4245",
+    "success": "#57F287"
+  },
+  "roles": [
+    { "name": "Admin", "color": "#FFFFFF", "permissions": ["Administrator"], "hoist": true },
+    { "name": "Member", "color": "#99AAB5" }
+  ],
+  "categories": [
+    {
+      "name": "Server",
+      "channels": [
+        { "name": "rules", "type": "text" },
+        { "name": "general", "type": "text" },
+        { "name": "voice", "type": "voice" }
+      ]
+    }
+  ],
+  "welcomeMessage": {
+    "channel": "general",
+    "embed": {
+      "title": "Welcome",
+      "description": "Hi, {user}.",
+      "color": "#2B2D31"
+    },
+    "autoRole": "Member"
+  },
+  "rules": ["Be nice."]
+}

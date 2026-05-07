@@ -1,0 +1,82 @@
+{
+  "id": "roleplay",
+  "name": "🎭 Roleplay",
+  "description": "Сервер для ролевых игр: миры, персонажи, лор.",
+  "version": "1.0.0",
+  "colorPalette": {
+    "primary": "#8E44AD",
+    "secondary": "#D4AF37",
+    "danger": "#C0392B",
+    "success": "#16A085"
+  },
+  "roles": [
+    {
+      "name": "🧙 Гейммастер",
+      "color": "#8E44AD",
+      "permissions": ["Administrator"],
+      "hoist": true
+    },
+    {
+      "name": "📜 Лорхранитель",
+      "color": "#D4AF37",
+      "permissions": ["ManageMessages"],
+      "hoist": true
+    },
+    { "name": "⚔️ Воин", "color": "#E74C3C" },
+    { "name": "🏹 Лучник", "color": "#27AE60" },
+    { "name": "🔮 Маг", "color": "#3498DB" },
+    { "name": "🗡️ Разбойник", "color": "#7F8C8D" }
+  ],
+  "categories": [
+    {
+      "name": "📋 ИНФОРМАЦИЯ",
+      "channels": [
+        { "name": "📜-правила", "type": "text" },
+        { "name": "📖-лор", "type": "text" },
+        { "name": "👤-персонажи", "type": "forum" }
+      ]
+    },
+    {
+      "name": "🎭 ИГРА",
+      "channels": [
+        { "name": "🌍-таверна", "type": "text" },
+        { "name": "🏰-замок", "type": "text" },
+        { "name": "🌲-лес", "type": "text" },
+        { "name": "🗺️-приключения", "type": "forum" },
+        { "name": "🎲-броски", "type": "text" }
+      ]
+    },
+    {
+      "name": "💬 МЕТА",
+      "channels": [
+        { "name": "💬-обсуждение", "type": "text" },
+        { "name": "🎨-арты-персонажей", "type": "text" }
+      ]
+    },
+    {
+      "name": "🔊 ГОЛОСОВЫЕ",
+      "channels": [
+        { "name": "🎙️ Сессия", "type": "voice", "userLimit": 8 },
+        { "name": "🎤 Общий", "type": "voice" },
+        { "name": "➕ Создать комнату", "type": "voice", "tempVoice": true }
+      ]
+    }
+  ],
+  "automod": {
+    "antiSpam": { "enabled": true, "messageLimit": 5, "interval": 5 }
+  },
+  "welcomeMessage": {
+    "channel": "📜-правила",
+    "embed": {
+      "title": "🎭 Добро пожаловать, путник!",
+      "description": "Создай персонажа в #👤-персонажи и присоединяйся к приключению.",
+      "color": "#8E44AD"
+    }
+  },
+  "rules": [
+    "Уважайте отыгрыш других игроков",
+    "Никакого ООС-пакостничества",
+    "Спорные ситуации решает гейммастер",
+    "Запрещён мета-гейминг"
+  ]
+}
